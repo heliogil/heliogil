@@ -21,6 +21,17 @@ Predicts fire risk (Low / Medium / High) for each municipality and day, using on
 - Delivered explainability (SHAP), bias tests, hyperparameter tuning and an A/B test plan.
 - Declared the goal it did not reach: High-risk days warned, 51.2 vs the 60 target per 100.
 
+### ⚙️ Domain-neutral SaaS, Content & Agent Ops infrastructure — [repo](https://github.com/heliogil/venture-saas-core)
+*Python 3.12, SQLite WAL, httpx · 100% offline test suite (`pytest` + `MockTransport`)*
+
+Reusable, domain-agnostic backend building blocks extracted from production systems:
+
+- **Server-side CRO engine:** deterministic UTM message-match priority combined with a Thompson Sampling multi-armed bandit, bot filtering, and atomic SQLite counters.
+- **Idempotent Conversions API client:** pre-flight `event_id` reservation in SQLite before HTTP dispatch (preventing duplicate conversion events on concurrent webhooks), SHA-256 PII normalization, and persisted retry queue.
+- **Automated content & publishing pipeline:** deterministic copy/compliance linting, human-in-the-loop approval gate, and idempotent scheduled publishing.
+- **MCP-style agent operations:** tool registry for operational AI agents with boolean-only integration health checks (zero raw secret exposure), approval-gated writes, and audit logging.
+- **Transactional state machine:** explicit lifecycle transitions backed by SQLite `SAVEPOINT`s and an append-only audit log.
+
 ### 🖥️ Rei do FPS — [reidofps.com.br](https://reidofps.com.br)
 *Product I designed and launched · SEO + affiliate model · [repo](https://github.com/heliogil/fpsreal)*
 
@@ -29,6 +40,10 @@ Brazil's PC-build comparator ranked by **cost per FPS** instead of specs.
 - Positioning and brand (name, mascot, "we estimate FPS, we never fake it" as a trust promise).
 - Data product: catalog of real parts, 600+ FPS estimates with confidence bands, compatibility rules, affiliate click tracking.
 - Built so content comes from the data (price anomalies → posts), which is the growth loop.
+
+### 🔎 Intent-signal lead scoring — [showcase](https://github.com/heliogil/demand-scanner-showcase)
+Scans 8 public sources for buying signals, scores each lead 1–10 on fit, budget and urgency, and drafts the first message for a human to approve.
+The SDR workflow, automated up to the point where judgment matters.
 
 ### 📊 Marketing data projects (MBA)
 Business questions, each answered in money or a decision:
@@ -41,21 +56,6 @@ Business questions, each answered in money or a decision:
 | Which region gives the best return with the lowest loss risk? | Bootstrap profit & risk |
 | Do weather and day of week change taxi demand? | SQL + hypothesis testing |
 | Live dashboard of used-car listings | Streamlit · [app](https://tripleten-4evz.onrender.com/) · [repo](https://github.com/heliogil/used-car-listings-dashboard) |
-
-### ⚙️ Domain-neutral SaaS, Content & Agent Ops infrastructure — [repo](https://github.com/heliogil/venture-saas-core)
-*Python 3.12, SQLite WAL, httpx · 100% offline test suite (`pytest` + `MockTransport`)*
-
-Reusable, domain-agnostic backend building blocks extracted from production systems:
-
-- **Server-side CRO engine:** deterministic UTM message-match priority combined with a Thompson Sampling multi-armed bandit, bot filtering, and atomic SQLite counters.
-- **Idempotent Conversions API client:** pre-flight `event_id` reservation in SQLite before HTTP dispatch (preventing duplicate conversion events on concurrent webhooks), SHA-256 PII normalization, and persisted retry queue.
-- **Automated content & publishing pipeline:** deterministic copy/compliance linting, human-in-the-loop approval gate, and idempotent scheduled publishing.
-- **MCP-style agent operations:** tool registry for operational AI agents with boolean-only integration health checks (zero raw secret exposure), approval-gated writes, and audit logging.
-- **Transactional state machine:** explicit lifecycle transitions backed by SQLite `SAVEPOINT`s and an append-only audit log.
-
-### 🔎 Intent-signal lead scoring — [showcase](https://github.com/heliogil/demand-scanner-showcase)
-Scans 8 public sources for buying signals, scores each lead 1–10 on fit, budget and urgency, and drafts the first message for a human to approve.
-The SDR workflow, automated up to the point where judgment matters.
 
 ---
 
