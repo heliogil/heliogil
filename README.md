@@ -18,11 +18,15 @@ which leads to call first, which test to run next, and what a conversion point i
 
 ```mermaid
 flowchart LR
-    A["Data & ML (risco-incendio-municipio)"] --> B["Growth, CRO & Publishing (venture-saas-core)"]
-    B --> C["Live Data Product (Rei do FPS)"]
-    B --> D["AI Agent Ops (demand-scanner-showcase)"]
-    C --> E["Measurable Business Decisions"]
-    D --> E
+    Core["Business Decision & ROI"] --> ML["Predictive Modeling · risco-incendio-municipio"]
+    Core --> Infra["Growth, CRO, Publishing & MCP · venture-saas-core"]
+    Core --> Prod["Live Data & SEO Product · Rei do FPS"]
+    Core --> SDR["AI Lead Scoring · demand-scanner-showcase"]
+
+    click ML "https://github.com/heliogil/risco-incendio-municipio"
+    click Infra "https://github.com/heliogil/venture-saas-core"
+    click Prod "https://reidofps.com.br"
+    click SDR "https://github.com/heliogil/demand-scanner-showcase"
 ```
 
 ---
