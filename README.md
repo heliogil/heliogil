@@ -1,11 +1,29 @@
+![Banner](assets/banner.png)
+
 # Hélio Gil
 
 **Marketing Analytics · Data Analytics · Growth & CRO · Lifecycle/CRM** — 15+ years building businesses, now building the data & AI systems behind the decision.
 
 B.A. in Advertising · MBA in Data Science & AI (TripleTen, 2026) · Brasília, Brazil (UTC−3, overlaps with US hours) · English: fluent
 
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8)
+![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8)
+![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=38BDF8)
+![Streamlit](https://img.shields.io/badge/Streamlit-0F172A?style=flat-square&logo=streamlit&logoColor=38BDF8)
+![AI Agents & MCP](https://img.shields.io/badge/AI%20Agents%20%26%20MCP-0F172A?style=flat-square&logoColor=38BDF8)
+
 I've run the business side (founded and managed companies for over a decade) and now I work where marketing meets data:
 which leads to call first, which test to run next, and what a conversion point is worth in money.
+
+```mermaid
+flowchart LR
+    A["Data & ML (risco-incendio-municipio)"] --> B["Growth, CRO & Publishing (venture-saas-core)"]
+    B --> C["Live Data Product (Rei do FPS)"]
+    B --> D["AI Agent Ops (demand-scanner-showcase)"]
+    C --> E["Measurable Business Decisions"]
+    D --> E
+```
 
 ---
 
