@@ -1,6 +1,6 @@
 # Hélio Gil
 
-**Management · Marketing · Data with AI** — a marketer who builds the data behind the decision.
+**Marketing Analytics · Data Analytics · Growth & CRO · Lifecycle/CRM** — 15+ years building businesses, now building the data & AI systems behind the decision.
 
 B.A. in Advertising · MBA in Data Science & AI (TripleTen, 2026) · Brasília, Brazil (UTC−3, overlaps with US hours) · English: fluent
 
@@ -40,7 +40,16 @@ Business questions, each answered in money or a decision:
 | Which phone plan should we recommend to each user? | Classification on usage behavior |
 | Which region gives the best return with the lowest loss risk? | Bootstrap profit & risk |
 | Do weather and day of week change taxi demand? | SQL + hypothesis testing |
-| Live dashboard of used-car listings | Streamlit · [app](https://tripleten-4evz.onrender.com/) · [repo](https://github.com/heliogil/Tripleten) |
+| Live dashboard of used-car listings | Streamlit · [app](https://tripleten-4evz.onrender.com/) · [repo](https://github.com/heliogil/used-car-listings-dashboard) |
+
+### ⚙️ Domain-neutral SaaS & Growth infrastructure — [repo](https://github.com/heliogil/venture-saas-core)
+*Python 3.12, SQLite WAL, httpx · 100% offline test suite (`pytest` + `MockTransport`)*
+
+Reusable, domain-agnostic backend building blocks extracted from production systems:
+
+- **Server-side CRO engine:** deterministic UTM message-match priority combined with a Thompson Sampling multi-armed bandit, bot filtering, and atomic SQLite counters.
+- **Idempotent Conversions API client:** pre-flight `event_id` reservation in SQLite before HTTP dispatch (preventing duplicate conversion events on concurrent webhooks), SHA-256 PII normalization, and persisted retry queue.
+- **Transactional state machine:** explicit lifecycle transitions backed by SQLite `SAVEPOINT`s and an append-only audit log.
 
 ### 🔎 Intent-signal lead scoring — [showcase](https://github.com/heliogil/demand-scanner-showcase)
 Scans 8 public sources for buying signals, scores each lead 1–10 on fit, budget and urgency, and drafts the first message for a human to approve.
