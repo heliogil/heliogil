@@ -42,13 +42,15 @@ Business questions, each answered in money or a decision:
 | Do weather and day of week change taxi demand? | SQL + hypothesis testing |
 | Live dashboard of used-car listings | Streamlit · [app](https://tripleten-4evz.onrender.com/) · [repo](https://github.com/heliogil/used-car-listings-dashboard) |
 
-### ⚙️ Domain-neutral SaaS & Growth infrastructure — [repo](https://github.com/heliogil/venture-saas-core)
+### ⚙️ Domain-neutral SaaS, Content & Agent Ops infrastructure — [repo](https://github.com/heliogil/venture-saas-core)
 *Python 3.12, SQLite WAL, httpx · 100% offline test suite (`pytest` + `MockTransport`)*
 
 Reusable, domain-agnostic backend building blocks extracted from production systems:
 
 - **Server-side CRO engine:** deterministic UTM message-match priority combined with a Thompson Sampling multi-armed bandit, bot filtering, and atomic SQLite counters.
 - **Idempotent Conversions API client:** pre-flight `event_id` reservation in SQLite before HTTP dispatch (preventing duplicate conversion events on concurrent webhooks), SHA-256 PII normalization, and persisted retry queue.
+- **Automated content & publishing pipeline:** deterministic copy/compliance linting, human-in-the-loop approval gate, and idempotent scheduled publishing.
+- **MCP-style agent operations:** tool registry for operational AI agents with boolean-only integration health checks (zero raw secret exposure), approval-gated writes, and audit logging.
 - **Transactional state machine:** explicit lifecycle transitions backed by SQLite `SAVEPOINT`s and an append-only audit log.
 
 ### 🔎 Intent-signal lead scoring — [showcase](https://github.com/heliogil/demand-scanner-showcase)
@@ -63,7 +65,7 @@ The SDR workflow, automated up to the point where judgment matters.
 - **Test before you scale.** Kill criteria written before the first experiment ([how I run experiments](https://github.com/heliogil/venture-studio-os)).
 - **AI as the team.** I direct AI agents to build, analyze and produce content — I read, review and decide.
 
-**Toolkit:** SQL · Python (pandas, scikit-learn, SHAP) · A/B testing & hypothesis tests · Plotly/Streamlit dashboards · funnel & cohort analysis · AI agents for automation
+**Toolkit:** SQL · Python (pandas, scikit-learn, SHAP, FastAPI) · A/B testing & Thompson Sampling · Plotly/Streamlit · funnel & cohort analysis · automated content pipelines · MCP tooling for AI agents
 
 ---
 
